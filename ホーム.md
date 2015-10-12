@@ -38,3 +38,4 @@ Fight Kanji　ようこそ！
 
 　　+ パスワードのリセット。
 
+[データベース定義](https://github.com/thanhnga67/bi_fight_kanji/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
