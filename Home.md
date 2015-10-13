@@ -2,12 +2,12 @@ Fight Kanji　ようこそ！
 
 == Quick Links ==
 
-+ ソースコード：https://github.com/minh93/bi_fight_kanji
++ ソースコード：https://github.com/thanhnga67/bi_fight_kanji
 
-+ ウィキ:　https://github.com/minh93/bi_fight_kanji/wiki
++ ウィキ:　https://github.com/thanhnga67/bi_fight_kanji/wiki
 
 #対象
-対象は、学生…
+対象は、初心者から上級性にかけて漢字を練習したい学生です。
 
 #目的
 日本語に関して、漢字を簡単に学ぶことができます。
